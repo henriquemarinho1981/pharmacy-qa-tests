@@ -1,0 +1,7 @@
+Testes - Login Drogaria
+
+1. Login válido
+2. Senha incorreta
+3. Usuário inexistente
+4. Campos vazios
+5. Bloqueio após 5 tentativas
